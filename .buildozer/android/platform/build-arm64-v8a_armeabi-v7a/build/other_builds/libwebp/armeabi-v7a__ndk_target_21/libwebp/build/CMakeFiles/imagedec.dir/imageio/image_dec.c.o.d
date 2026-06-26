@@ -1,0 +1,31 @@
+CMakeFiles/imagedec.dir/imageio/image_dec.c.o: \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/image_dec.c \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/./image_dec.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/src/webp/types.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/stddef.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_ptrdiff_t.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_size_t.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_wchar_t.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_null.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_max_align_t.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_offsetof.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/inttypes.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/inttypes.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/sys/cdefs.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/android/versioning.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/android/api-level.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/bits/get_device_api_level_inlines.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/android/ndk-version.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/stdint.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/stdint.h \
+  /home/lucca/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/bits/wchar_limits.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/build/src/webp/config.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././metadata.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././jpegdec.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././pngdec.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././pnmdec.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././tiffdec.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././webpdec.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/src/webp/decode.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/src/webp/./types.h \
+  /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libwebp/armeabi-v7a__ndk_target_21/libwebp/imageio/././wicdec.h

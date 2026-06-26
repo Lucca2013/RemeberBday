@@ -1,0 +1,6 @@
+#!/bin/sh
+if [ "$1" = "--version" ]; then
+    echo 'v2.3.0'
+else
+    echo '-I/home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/python-installs/rememberbday/armeabi-v7a/numpy/_core/include'
+fi

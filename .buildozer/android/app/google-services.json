@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842311607411",
+    "project_id": "remember-bday",
+    "storage_bucket": "remember-bday.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842311607411:android:ea3ab3da091d9247b73606",
+        "android_client_info": {
+          "package_name": "org.rememberbday.rememberbday"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDBGlu_pwMzEuZhAndCehM6uByQNIDIq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -70,12 +70,12 @@ class APIClient:
         except requests.exceptions.RequestException as e:
             return {'success': False, 'message': f'Connection error: {str(e)}'}
     
-    def login(self, username, password):
+    def login(self, username, password, firebase_id):
         try:
             response = requests.post(
                 f'{self.base_url}/auth/login',
                 headers=self._get_headers(),
-                json={'username': username, 'password': password},
+                json={'username': username, 'password': password, 'firebase_id': firebase_id},
                 timeout=self.timeout
             )
             return self._handle_response(response)
@@ -102,7 +102,7 @@ class APIClient:
             )
             return self._handle_response(response)
         except requests.exceptions.RequestException as e:
-            return {'success': False, 'message': f'Connection error: {str(e)}'}
+            return {'success': False, 'message': f'Connection error: {str(e)}', 'status_code': response.status_code}
     
     def create_birthday(self, name, date):
         try:

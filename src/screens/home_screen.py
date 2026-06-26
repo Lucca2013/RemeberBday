@@ -10,7 +10,6 @@ from threading import Thread
 from src.components.birthday_card import BirthdayCard
 from src.utils.date_formatter import DateFormatter
 
-
 class HomeScreen(MDScreen):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
@@ -20,12 +19,10 @@ class HomeScreen(MDScreen):
         self.add_button = None
     
     def load_birthdays(self):
-        """Carrega os aniversários da API"""
         self.ids.loadingbirthdayslabel.text = "Loading..."
         Thread(target=self._load_birthdays_thread).start()
     
     def _load_birthdays_thread(self):
-        """Thread para carregar aniversários"""
         app = MDApp.get_running_app()
         result = app.api_client.get_birthdays()
         Clock.schedule_once(lambda dt: self._handle_birthdays_loaded(result))
@@ -54,7 +51,6 @@ class HomeScreen(MDScreen):
             self.ids.loadingbirthdayslabel.text = 'Error loading birthdays'
     
     def show_add_dialog(self):
-        """Mostra o diálogo para adicionar aniversário"""
         WHITE = (1, 1, 1, 1)
         BLACK = (0, 0, 0, 1)
         TEXTFIELD_BG = (0.2, 0.0, 0.3, 1)
@@ -145,37 +141,30 @@ class HomeScreen(MDScreen):
         Thread(target=self._add_birthday_thread, args=(name, formatted_date)).start()
     
     def _add_birthday_thread(self, name, date):
-        """Thread para adicionar aniversário"""
         app = MDApp.get_running_app()
         result = app.api_client.create_birthday(name, date)
         Clock.schedule_once(lambda dt: self._handle_birthday_added(result))
     
     def _handle_birthday_added(self, result):
-        """Processa o resultado da adição"""
         if result['success']:
             if self.dialog:
                 self.dialog.dismiss()
             self.load_birthdays()
         else:
             self.add_button.disabled = False
-            # TODO: Mostrar mensagem de erro
     
     def delete_birthday(self, birthday_id):
-        """Deleta um aniversário"""
         Thread(target=self._delete_birthday_thread, args=(birthday_id,)).start()
     
     def _delete_birthday_thread(self, birthday_id):
-        """Thread para deletar aniversário"""
         app = MDApp.get_running_app()
         result = app.api_client.delete_birthday(birthday_id)
         Clock.schedule_once(lambda dt: self._handle_birthday_deleted(result))
     
     def _handle_birthday_deleted(self, result):
-        """Processa o resultado da deleção"""
         if result['success']:
             self.load_birthdays()
     
     def logout(self):
-        """Faz logout"""
         app = MDApp.get_running_app()
         app.logout()

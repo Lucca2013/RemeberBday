@@ -1,0 +1,10 @@
+prefix=/home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/libthorvg/armeabi-v7a__ndk_target_21/libthorvg/install
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: libthorvg
+Description: A Thor library for rendering vector graphics
+Version: 1.0.5
+Libs: -L${libdir} -lthorvg-1
+Libs.private: -fopenmp /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/libs_collections/rememberbday/armeabi-v7a/libpng16.so /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/other_builds/jpeg/armeabi-v7a__ndk_target_21/jpeg/libturbojpeg.so /home/lucca/Documents/RemeberBday/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/libs_collections/rememberbday/armeabi-v7a/libwebp.so
+Cflags: -I${includedir}/thorvg-1
